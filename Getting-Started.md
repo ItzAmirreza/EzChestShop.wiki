@@ -4,7 +4,7 @@ also post pre-releases over on [Discord](https://discord.gg/rSfsqgCqBZ).
 
 1. Download the plugin
 2. Put the jar file in the plugins folder.
-3. Make sure you have all [Dependencies](https://github.com/ItzAmirreza/EzChestShop/wiki/getting_started#dependencies)
+3. Make sure you have all [Dependencies](https://github.com/ItzAmirreza/EzChestShop/wiki/Getting-Started#dependencies)
 4. Start the server.
 
 ## Dependencies
