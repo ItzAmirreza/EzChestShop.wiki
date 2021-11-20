@@ -77,8 +77,8 @@ Under `economy.server-currency`, you can define the currency that you are using 
 
 ## Commands
 If your server is not using the /shop or /adminshop command for anything else, you can enable aliases for the /ecs and /ecsadmin commands!
-* `/ecs` works with `/shop` too if `commands.alias.ecs-shop` is set to true (default: false)
-* `/ecsadmin` works with `/adminshop` too if `commands.alias.ecsadmin-adminshop` is set to true (default: false)
+* `/ecs` works with `/shop` too if `commands.alias.ecs-shop` is set to true (default: false) _Change requires Restart._
+* `/ecsadmin` works with `/adminshop` too if `commands.alias.ecsadmin-adminshop` is set to true (default: false) _Change requires Restart._
 
 The `/checkprofits` command has a constant alias of `/cp`, but you can set how many purcheses/sales should be shown per page. (Default: 4)
 
