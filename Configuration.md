@@ -33,10 +33,10 @@ There are two main modes for Hologram display:
 
 By default, the distance based mode is used, but since it's more performance intensive, it can be turned off via `shops.hologram.distance.toggled`. _Change requires Restart._
 #### Distance based mode
-* `shops.hologram.distance.range` allows users to define a Range at which Holograms should render in. Be careful with this option as this can spawn in a lot of Holograms simultaniously, depending on Shop layouts, which might lag out player and potentially the server.
-* `shops.hologram.distance.show-items-first` makes Items render at the specified distance. Hologram texts will render only when looked at directly. This option is turned on by default.
+* `shops.hologram.distance.range` allows users to define a Range at which Holograms should render in. Be careful with this option as this can spawn in a lot of Holograms simultaniously, depending on shop layouts. This might lag out players and potentially the server.
+* `shops.hologram.distance.show-items-first` makes items render at the specified distance. Hologram texts will render only when looked at directly. This option is turned on by default.
 #### Eyeline based mode
-* `shops.hologram.hologram-disappearance-delay` is the delay after which a looked at Shop will disappear.
+* `shops.hologram.hologram-disappearance-delay` is the delay (in seconds) after which a looked at Shop will disappear. Defaults to 10 seconds.
 ### Rotation
 `shops.hologram.allow-rotation` by default this value is set to true. It allows users to rotate holograms around the chests. If set to false, players will not see the option to rotate holograms.
 
