@@ -8,6 +8,7 @@ also post pre-releases over on [Discord](https://discord.gg/rSfsqgCqBZ).
 4. Start the server.
 
 ## Dependencies
+These files need to be placed inside your plugins folder for EzChestShop to work.
 * [Vault](https://www.spigotmc.org/resources/vault.34315/)
 * [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
 * An economy plugin that uses the Vault API like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) or [EconomyPlus](https://www.spigotmc.org/resources/economyplus.92975/)
