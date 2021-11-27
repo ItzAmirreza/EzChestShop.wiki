@@ -4,7 +4,7 @@
 
 On This page, we will go over how to set up a complete Developing Environment from Start to Finish, including personal Server Setup, IDE Installing, Project Setup, Starting a Test Server and how to create your own Version of the plugin and help contributing to EzChestShop! 
 
-This Getting started page requires a bit of Java Knowledge, but since you are reading a tutorial about how to use get started from a very basic level with this plugin, I'm sure you're interested in Java! If you have little to no experience yet, try these [Tutorials](https://www.youtube.com/playlist?list=PL65-DKRLvp3Yn7iglPfxKoc7bl0N80XgG) by [Coded Red](https://www.youtube.com/c/CodedRed) for some Spigot plugin knowledge! If you're new to Java in general, I can recommend [Sololearn](https://sololearn.com), which is how I learned Java and many other languages!
+This Getting started page requires a bit of Java Knowledge, but since you are reading a tutorial about how to get started from a very basic level with this plugin, I'm sure you're interested in Java! If you have little to no experience yet, try these [Tutorials](https://www.youtube.com/playlist?list=PL65-DKRLvp3Yn7iglPfxKoc7bl0N80XgG) by [Coded Red](https://www.youtube.com/c/CodedRed) for some Spigot plugin knowledge! If you're new to Java in general, I can recommend [Sololearn](https://sololearn.com), which is how I learned Java and many other languages!
 
 # 1. Accounts and Software
 ## GitHub
@@ -14,7 +14,7 @@ EzChestShop is hosted via GitHub, just like this Wiki, and to access the plugin 
 ## Intellij Community Edition
 To get started with coding, a good IDE (Integrated Development Environment) is recommended. While Eclipse works too for many Java Developing projects, it is recommended to use Intellij as it offers way better support for Maven, a library management System we use. There is no need to download the Ultimate Edition, the [Community Version](https://www.jetbrains.com/idea/download) works just fine.
 ## GitHub Desktop (optional)
-If you are uncomfortable with the Command line or have never used GitHub before, [GitHub Desktop](https://desktop.github.com/) is a free program that allows you to manage your repositories, branches, pull requests using a GUI.
+If you are uncomfortable with the Command line or have never used GitHub before, [GitHub Desktop](https://desktop.github.com/) is a free program that allows you to manage your repositories, branches, and pull requests using a GUI.
 
 *What the hell is a repository and all that other nonsense?*
  - Well, feel free to check out the [Quick Start Guide](https://docs.github.com/en/get-started) from GitHub. If you want to try the Command line edition and are having troubles remembering the commands, here's some [Cats](https://girliemac.com/blog/2017/12/26/git-purr/) for you!
@@ -61,7 +61,8 @@ Now let's modify the Message, by adding your name after the `.getVersion()` meth
     public void onEnable() {
 
         plugin = this;
-        logConsole("&c[&eEzChestShop&c] &aEnabling EzChestShop - version " + this.getDescription().getVersion());
+        logConsole("&c[&eEzChestShop&c] &aEnabling EzChestShop - version " 
+        + this.getDescription().getVersion());
         saveDefaultConfig();
         ...
     }
@@ -72,7 +73,8 @@ Once done, it should look similar to this:
     public void onEnable() {
 
         plugin = this;
-        logConsole("&c[&eEzChestShop&c] &aEnabling EzChestShop - version " + this.getDescription().getVersion() + " ElitoGame");
+        logConsole("&c[&eEzChestShop&c] &aEnabling EzChestShop - version " 
+        + this.getDescription().getVersion() + " ElitoGame");
         saveDefaultConfig();
         ...
     }
@@ -87,7 +89,7 @@ For that, we will be using Maven, a system that helps us manage libraries and ex
 
 In the top Right Corner of the Screen, you will find a Tab on the right bar called `Maven`. Expand the Tab and you will see `EzChestShop` and below `Lifecycle`. Expand the `Lifecycle` and click on `package`. If everything went right, the plugin should now be compiling in the `Run` Console down below! It should stop with the Message *Process finished with exit code 0*
 
-You can find the compiled version in the `target` folder, which should be located at the same level as your `src` folder, directly below it. Inside the `target` folder, you will find 3 versions: *EzChestShop-1.x.x-shaded.jar*, *EzChestShop-1.x.x-original.jar* and *EzChestShop-1.x.x.jar*. We are interested in the later of them, the others are simply created in the process of packaging.
+You can find the compiled version in the `target` folder, which should be located at the same level as your `src` folder, directly below it. Inside the `target` folder, you will find 3 versions: *EzChestShop-1.x.x-shaded.jar*, *EzChestShop-1.x.x-original.jar* and *EzChestShop-1.x.x.jar*. We are interested in the last of them, the others are simply created in the process of packaging.
 
 # 4. Local Server
 
