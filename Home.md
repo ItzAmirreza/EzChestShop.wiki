@@ -9,4 +9,5 @@ EzChestShop is a free open source plugin! You can get your hands on it over on [
 * Languages (WIP)
 * Support (WIP)
 * Contributing (WIP)
+* [Dev Setup for Starters](https://github.com/ItzAmirreza/EzChestShop/wiki/Dev-Setup-for-Starters)
 * API usage (WIP)
