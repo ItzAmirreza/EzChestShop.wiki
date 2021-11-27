@@ -102,9 +102,9 @@ To create a server we'll have to download one. We can't use a vanilla server, as
 Now that you've chosen a .jar, move it into the directory where you want to keep your server files.
 
 ### Command line
-Depending on your System, this step will look differently, but you will need this *Command*:
+Depending on your System, this step will look differently, but you will need this *Command*, where you replace `server.jar` with the name of the file you just downloaded:
 ```bat
-java -Xmx1024M -Xms1024M -jar paper-1.17.1-388.jar
+java -Xmx1024M -Xms1024M -jar server.jar
 ```
 - Windows: You can create a batch script like `start.bat`. Open it in a text Editor like Notepad++ or similar. Paste the *Command*, save and run it. (Alternatively, open the Command Prompt or Powershell - `cmd` or `powershell` in the Adress bar, and run the *Command*)
 
