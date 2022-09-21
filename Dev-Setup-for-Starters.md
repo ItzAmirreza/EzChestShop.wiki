@@ -42,6 +42,7 @@ When you first open Intellij, you will be presented with the Homescreen. In ther
 ![Open a Project in Intellij](https://media.discordapp.net/attachments/913885553206911048/913885656281915422/Screenshot_593.png)
 
 Alternatively, if you are already in the Developing area, you can access the Open menu using `File -> Open`
+
 ![File -> Open in Intellij](https://media.discordapp.net/attachments/913885553206911048/913885656458088458/Screenshot_598.png)
 
 When first opening a new Project in Intellij, you might have to wait a few minutes, because the Software is indexing the project. You can see the progress bar in the bottom right. Meanwhile, look into downloading the Build tools or setting up your local Server.
@@ -49,7 +50,16 @@ When first opening a new Project in Intellij, you might have to wait a few minut
 ## Downloading Spigot Build Tools
 In order to access all the Libararies used by plugins like EzChestShop it is Required to Download Build Tools. Additionally Build Tools are a nice way of looking up which Events and other classes exist in Spigot.
 
-All the infos about Build Tools and how to get them, can be found in the [Spigot Wiki](https://www.spigotmc.org/wiki/buildtools/)!
+All the infos about Build Tools and how to get them, can be found in the [Spigot Wiki](https://www.spigotmc.org/wiki/buildtools/)! For EzChestShop you will need these versions:
+  - [1.14 R1](https://www.spigotmc.org/wiki/buildtools/#1-14-4) `java -jar BuildTools.jar --rev 1.14.4`
+  - [1.15 R1](https://www.spigotmc.org/wiki/buildtools/#1-15-2) `java -jar BuildTools.jar --rev 1.15.2`
+  - [1.16 R1](https://www.spigotmc.org/wiki/buildtools/#1-16-1) `java -jar BuildTools.jar --rev 1.16.1`
+  - [1.16 R2](https://www.spigotmc.org/wiki/buildtools/#1-16-3) `java -jar BuildTools.jar --rev 1.16.3`
+  - [1.16 R3](https://www.spigotmc.org/wiki/buildtools/#1-16-5) `java -jar BuildTools.jar --rev 1.16.5`
+  - [1.17 R1](https://www.spigotmc.org/wiki/buildtools/#1-17-2) `java -jar BuildTools.jar --rev 1.17.2`
+  - [1.18 R1](https://www.spigotmc.org/wiki/buildtools/#1-18-1) `java -jar BuildTools.jar --rev 1.18.1`
+  - [1.18 R2](https://www.spigotmc.org/wiki/buildtools/#1-18-2) `java -jar BuildTools.jar --rev 1.18.2`
+  - [1.19 R1](https://www.spigotmc.org/wiki/buildtools/#1-19-2) `java -jar BuildTools.jar --rev 1.19.2`
 
 ## Making your first changes
 Let's start simple, by changing the Enable Message of the Plugin!
