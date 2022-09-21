@@ -18,6 +18,9 @@ If you think the texts and floating item(s) are too clustered together, you can 
 * `<sell>..</sell>` ... HTML like tags, that are used for marking text as the sell price. When a Shop has disabled sell, everything between the tags (..) will be hidden.
 * `<separator>..</separator>` ... HTML like tags, that are used for marking text as separators between buy and sell price. The contents of these tags (..) will only be shown if both buy and sell are enabled. If neither is enabled the disabled message of the Locale_XX.yml will be displayed.
 * `[item]` ... This element will be replaced with a floating item, representing the item for sale. Any further content in this line is ignored.
+* `<emptyShopInfo/>` ... HTML like tag that only shows up for the owner of a shop if his shop is empty. This line only shows up on non-server owned shops with buy enabled.
+* `<custom{1,2,3,4}/>` ... HTML like tag that will be replaced by user defined custom Hologram messages.
+* `<itemData{number(1-maxInteger) || Rest}/>` ... HTML like tag that will be replaced with data from an Item. This currently includes Shulkerbox contents and Enchantments.
 #### Placeholders
 * %currency% ... currency used by the server, defined under `shop.economy.currency`.
 * %buy% ... buy price of the shop
@@ -72,6 +75,14 @@ If `shop.settings.zero-price-equals-disabled` is set to true (default), a newly 
 ### Other
 If `shop.settings.add-shulkershop-lore` is set to true (default), mined Shulkerbox shops will have a lore text, including details about the shop, like Item sold, Owner, etc (customizable via the translation files).
 
+If `shop.settings.custom-amount-transactions` is set to true (default), players can buy any amount of items via the Sign GUI (as long as they can afford/carry this much or as long as the shop owner can afford/buy/sell this amount). If false, this option won't render in the GUI at all.
+
+### Hologram messages
+* `shop.settings.hologram-messages.enabled` enables users to create custom messages above their Shop enabled by default.
+* `shop.settings.hologram-messages.show-always` toggles if these messages should always be visible, regardless of `shops.hologram.distance.show-items-first`
+* `shop.settings.hologram-messages.line-count-default` sets the default amount of lines that can be used for Hologram messages. Default = 1 (1-4). This setting will be overridden if `permissions.hologram-message-line-count` is true.
+* `shop.settings.hologram-messages.show-empty-shop-always` toggles if <emptyShopInfo/> should show up regardless of `shops.hologram.distance.show-items-first.
+
 ## Economy
 Under `economy.server-currency`, you can define the currency that you are using for your server. Default = `$`
 
@@ -83,10 +94,20 @@ If your server is not using the /shop or /adminshop command for anything else, y
 The `/checkprofits` command has a constant alias of `/cp`, but you can set how many purcheses/sales should be shown per page. (Default: 4)
 
 ## Permissions
-If `permissions.create-shops` is set to true (default: false), players will require the permission `ecs.shops.limit.X` in order to create shops. `X` is the maximum amount of shops a player can create. If infinite at a certain rank, just set it to `999999` or any ridiculously high number.
+* If `permissions.create-shops` is set to true (default: false), players will require the permission `ecs.shops.limit.X` in order to create shops. `X` is the maximum amount of shops a player can create. If infinite at a certain rank, just set it to `999999` or any ridiculously high number.
+* `hologram-message-limit` limits how many shops can receive custom hologram messages. Permission: `ecs.shops.hologram.messages.limit.X` Default=false
+* `hologram-message-line-count` defines how many lines you can use for custom hologram messages. Permission: `ecs.shops.hologram.messages.lines.X` Default=false
 
 ## Tasks
 The option `tasks.check-for-removed-shops` will enable a timed scanner that looks for broken shops, that are still saved, but actually do no longer exist. This might occur, when another plugin removes a chest shop. If the option is causing too much lag, set it to false (default: true). _Change requires Restart._
+
+## Database
+This section is still WIP
+
+## Other
+* If `other.notify-op-of-updates` is true (default) Operators will receive a message when logging in if a new version of the plugin has been released.
+* If `other.notify-op-of-overlapping-gui-items` is true (default) Operators will be informed on login when items that usually should not overlap or overlapping. Items that may overlap are different types of rotations, toggle buttons, as well as the view-container/view-container-as-admin option. This may happen if GUIs have been customized and the automatic updater doesn't succeed.
+* `other. notify-op-of-overflowing-gui-items` (default = true) informs Operators if items are placed in a spot where they are outside the gui and therefore invisible. This may happen if GUIs have been customized and the automatic updater doesn't succeed.
 
 ## Default configuration
 ```yml
@@ -96,7 +117,7 @@ The option `tasks.check-for-removed-shops` will enable a timed scanner that look
 language: Locale_EN
 shops:
   hologram:
-   # holograms are all shown in the async way and they won't waste a single tick / nor they are buggy like some other plugins
+    # holograms are all shown in the async way and they won't waste a single tick / nor they are buggy like some other plugins
     show-holograms: true
     # represents the holographic texts of chestshops. Use %item% to display the item's display name.
     # Use [item] for 1 Line to display the floating item. Use %buy% for buy price and %sell% for sell price.
@@ -104,12 +125,32 @@ shops:
     # %maxbuy% & %maxsell% can be used to define the maximum amount a player can buy/sell to a shop at this time.
     # The HTML like <buy></buy> Syntax allows the plugin to remove parts of the message if buy/sell are disabled.
     holo-structure:
+      - "<emptyShopInfo/>"
+      - "<custom1/>"
+      - "<custom2/>"
+      - "<custom3/>"
+      - "<custom4/>"
       - "<buy>&fBuy: &a%buy% %currency%</buy><separator> &f| </separator><sell>&fSell: &c%sell% %currency%</sell>"
       - "&d%item%"
+      - "<itemdata1/>"
+      - "<itemdata2/>"
+      - "<itemdata3/>"
+      - "<itemdata4/>"
+      - "<itemdataRest/>"
       - "[item]"
     holo-structure-adminshop:
+      - "<emptyShopInfo/>"
+      - "<custom1/>"
+      - "<custom2/>"
+      - "<custom3/>"
+      - "<custom4/>"
       - "<buy>&fBuy: &a%buy% %currency%</buy><separator> &f| </separator><sell>&fSell: &c%sell% %currency%</sell>"
       - "&d%item%"
+      - "<itemdata1/>"
+      - "<itemdata2/>"
+      - "<itemdata3/>"
+      - "<itemdata4/>"
+      - "<itemdataRest/>"
       - "[item]"
     # Define a custom Line spacing multiplier. 1 is default.
     holo-line-spacing: 1
@@ -131,13 +172,13 @@ shops:
     barrels: true
     shulkers: true
   display:
-   # define how the plugin should format displayed numbers, use: https://docs.oracle.com/en/java/javase/14/docs/api/java.base/java/text/DecimalFormat.html
+    # define how the plugin should format displayed numbers, use: https://docs.oracle.com/en/java/javase/14/docs/api/java.base/java/text/DecimalFormat.html
     number-format:
       gui: "###,###.##"
       chat: "###,###.##"
       hologram: "###,###.##"
   settings:
-   # Define the default settings when creating a shop:
+    # Define the default settings when creating a shop:
     defaults:
       transaction-message: false
       disable-buying: false
@@ -150,20 +191,59 @@ shops:
     buy-greater-than-sell: true
     # If set to true Shulker shops will be given some Lore when mined (Set inside the language files)
     add-shulkershop-lore: true
+    # Toggle if custom amount buying or selling should be enabled.
+    custom-amount-transactions: true
+    hologram-messages:
+      enabled: true
+      # When true, custom hologram messages will be displayed even if hologram.distance.show-items-first is enabled.
+      show-always: false
+      # Sets how many lines can be used for custom hologram messages. If permissions.hologram-message-line-count is true, this setting is overridden.
+      line-count-default: 1
+      # If true, this will always show players if a shop is empty.
+      show-empty-shop-always: true
 economy:
- # Used to replace %currency% for the language files and the 2nd hologram line.
+  # Used to replace %currency% for the language files and the 2nd hologram line.
   server-currency: $
 commands:
- # Register easier to remember alias on server startup: /shop and /adminshop
+  # Register easier to remember alias on server startup: /shop and /adminshop
   alias:
     ecs-shop: false
     ecsadmin-adminshop: false
   checkprofit-lines-per-page: 4
 permissions:
- # If set to true, players require the permission "ecs.shops.limit.X" where X is the maximum amount of shops a player can create.
+  # If set to true, players require the permission "ecs.shops.limit.X" where X is the maximum amount of shops a player can create.
   create-shops: false
+  # Limit the amount of hologram messages a player can create. Use "ecs.shops.hologram.messages.limit.X"
+  hologram-message-limit: false
+  # Specify how many lines a player can use for their hologram messages. Use "ecs.shops.hologram.messages.lines.X"
+  hologram-message-line-count: false
 tasks:
- # Normally, This option is for when server(basically other plugins) remove the chest shop, in this case, it could result in some issues
+  # Normally, This option is for when server(basically other plugins) remove the chest shop, in this case, it could result in some issues
   # if this is causing so much lag, you can turn this off (requires restart)
-  check-for-removed-shops: true
+  check-for-removed-shops: false
+#databases section
+database:
+  #available types SQLite, MySQL & MongoDB (MySQL & MongoDB is recommended for the best performance)
+  type: SQLite
+  #MySQL database information in case of usage
+  mysql:
+    ip: 127.0.0.1
+    port: 3306
+    tables-prefix: ecs_
+    database: TheDatabaseName
+    username: TheUsername
+    password: ThePassword
+    ssl: false
+  #MongoDB database information in case of usage
+  mongodb:
+    #Lazy devs only accept connection string sry buddy ^_^
+    connection-string: "connection string"
+integration:
+  worldguard: true
+other:
+  notify-op-of-updates: true
+  # When certain items are overlapping/overflowing in the gui configuration, the plugin will notify ops to take actions.
+  # If you don't temper with the guis, you should never receive a notification and gui updates will happen automatically.
+  notify-op-of-overlapping-gui-items: true
+  notify-op-of-overflowing-gui-items: true
 ```
