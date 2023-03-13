@@ -14,7 +14,5 @@ These files need to be placed inside your plugins folder for EzChestShop to work
 
 # Try out EzChestShop
 The Servers below are using EzChestShop. If you just want to test out the plugin, hop on any of these servers and try out the Shop Systems!
-* hub.madcraft.ir **(survival)**
-* atomcraft.pro **(skyblock)**
 
 *If you want your server to appear on this list, contact ElitoGame or Dead_Light on [Discord](https://discord.gg/rSfsqgCqBZ)*
