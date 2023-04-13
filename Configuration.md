@@ -19,6 +19,7 @@ If you think the texts and floating item(s) are too clustered together, you can 
 * `<separator>..</separator>` ... HTML like tags, that are used for marking text as separators between buy and sell price. The contents of these tags (..) will only be shown if both buy and sell are enabled. If neither is enabled the disabled message of the Locale_XX.yml will be displayed.
 * `[item]` ... This element will be replaced with a floating item, representing the item for sale. Any further content in this line is ignored.
 * `<emptyShopInfo/>` ... HTML like tag that only shows up for the owner of a shop if his shop is empty. This line only shows up on non-server owned shops with buy enabled.
+* `<empty/>` ... This tag simply defines a empty line that has the same height as a text line, without rendering anything inside.
 * `<custom{1,2,3,4}/>` ... HTML like tag that will be replaced by user defined custom Hologram messages.
 * `<itemData{number(1-maxInteger) || Rest}/>` ... HTML like tag that will be replaced with data from an Item. This currently includes Shulkerbox contents and Enchantments.
 #### Placeholders
@@ -102,12 +103,26 @@ The `/checkprofits` command has a constant alias of `/cp`, but you can set how m
 The option `tasks.check-for-removed-shops` will enable a timed scanner that looks for broken shops, that are still saved, but actually do no longer exist. This might occur, when another plugin removes a chest shop. If the option is causing too much lag, set it to false (default: true). _Change requires Restart._
 
 ## Database
-This section is still WIP
+There are currently 2 types of databases available.
+* SQLite
+* MySQL
+By default SQLite is enabled as it will very likely work for any server. However, if you are running a big server and have the capabilities to run MySQL, we'd advise you to change to this model. 
+
+### Migrating Databases
+We do not have a system in place to mirror data between different types of databases, however since shops are saved in the minecraft world itself, those won't be lost - whenever a player interacts with a chest that is not in the database, but indeed a shop, it will automatically be re-added. You will however loose data that is saved in the database only like `/checkprofits` data or custom hologram messages. The holograms of shops will also not display until a player interacts with the shop for the first time. If none of these is a problem for you, migrating should be as simple as changing the `database.type` and in case of MySQL, adding the required information.
+
+## Integration
+This section allows you to disable some of our integrations, should they cause any troubles and are actually not important for you.
+* WorldGuard - This integration allows custom WorldGuard flags to manage shop creation and access in areas. These need to be loaded on load, so it might break on a /reload or when using Plugman to add/remove ECS. If you simply reboot your server every change (as is recommended practice anyway), this should not affect you at all.
+* We are looking into further integrations with popular claim plugins, feel free to contact us on discord if you have a suggestion for a popular integration!
 
 ## Other
 * If `other.notify-op-of-updates` is true (default) Operators will receive a message when logging in if a new version of the plugin has been released.
 * If `other.notify-op-of-overlapping-gui-items` is true (default) Operators will be informed on login when items that usually should not overlap or overlapping. Items that may overlap are different types of rotations, toggle buttons, as well as the view-container/view-container-as-admin option. This may happen if GUIs have been customized and the automatic updater doesn't succeed.
 * `other. notify-op-of-overflowing-gui-items` (default = true) informs Operators if items are placed in a spot where they are outside the gui and therefore invisible. This may happen if GUIs have been customized and the automatic updater doesn't succeed.
+
+## Protection
+Since v1.5.4, ECS now supports shop protection. This feature is still partially experimental and some edge cases may not be considered yet. If you run into any of those, please contact us on discord and we'll be happy to help out. The feature is on by default `protection.prevent-shop-destruction`.
 
 ## Default configuration
 ```yml
@@ -139,7 +154,6 @@ shops:
       - "<itemdataRest/>"
       - "[item]"
     holo-structure-adminshop:
-      - "<emptyShopInfo/>"
       - "<custom1/>"
       - "<custom2/>"
       - "<custom3/>"
@@ -170,7 +184,7 @@ shops:
     chests: true
     trapped-chests: true
     barrels: true
-    shulkers: true
+    shulkers: false
   display:
     # define how the plugin should format displayed numbers, use: https://docs.oracle.com/en/java/javase/14/docs/api/java.base/java/text/DecimalFormat.html
     number-format:
@@ -223,7 +237,7 @@ tasks:
   check-for-removed-shops: false
 #databases section
 database:
-  #available types SQLite, MySQL & MongoDB (MySQL & MongoDB is recommended for the best performance)
+  #available types SQLite & MySQL  (MySQL is recommended for the best  & big servers)
   type: SQLite
   #MySQL database information in case of usage
   mysql:
@@ -233,11 +247,8 @@ database:
     database: TheDatabaseName
     username: TheUsername
     password: ThePassword
+    max-pool: 10
     ssl: false
-  #MongoDB database information in case of usage
-  mongodb:
-    #Lazy devs only accept connection string sry buddy ^_^
-    connection-string: "connection string"
 integration:
   worldguard: true
 other:
@@ -245,5 +256,6 @@ other:
   # When certain items are overlapping/overflowing in the gui configuration, the plugin will notify ops to take actions.
   # If you don't temper with the guis, you should never receive a notification and gui updates will happen automatically.
   notify-op-of-overlapping-gui-items: true
-  notify-op-of-overflowing-gui-items: true
+protection:
+  prevent-shop-destruction: true
 ```
