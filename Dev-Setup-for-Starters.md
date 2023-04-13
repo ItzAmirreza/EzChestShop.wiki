@@ -60,6 +60,8 @@ All the infos about Build Tools and how to get them, can be found in the [Spigot
   - [1.18 R1](https://www.spigotmc.org/wiki/buildtools/#1-18-1) `java -jar BuildTools.jar --rev 1.18.1`
   - [1.18 R2](https://www.spigotmc.org/wiki/buildtools/#1-18-2) `java -jar BuildTools.jar --rev 1.18.2`
   - [1.19 R1](https://www.spigotmc.org/wiki/buildtools/#1-19-2) `java -jar BuildTools.jar --rev 1.19.2`
+  - [1.19 R2](https://www.spigotmc.org/wiki/buildtools/#1-19-3) `java -jar BuildTools.jar --rev 1.19.3`
+  - [1.19 R3](https://www.spigotmc.org/wiki/buildtools/#1-19-4) `java -jar BuildTools.jar --rev 1.19.4`
 
 ## Making your first changes
 Let's start simple, by changing the Enable Message of the Plugin!
@@ -128,7 +130,7 @@ After you ran the command once, the console will ceate a few files and folders, 
 Congratiulations 🎉
 
 ## Adding the Required Plugins
-EzChestShop has currently 3 dependencies, which you can find on the [Getting Started](https://github.com/ItzAmirreza/EzChestShop/wiki/Getting-Started#dependencies) Wiki.
+EzChestShop has currently 2 dependencies, which you can find on the [Getting Started](https://github.com/ItzAmirreza/EzChestShop/wiki/Getting-Started#dependencies) Wiki.
 
 Copy the *EzChestShop-1.x.x.jar* from the `target` folder into your server folder in the `plugins` folder. And all the dependencies too.
 
