@@ -43,6 +43,8 @@ Here is a example of custom Items being used to customize the shop GUI. The blac
 
 ## Config file Editor
 
-The config editor is harder to read and may in some cases take longer (or sometimes shorter) to edit. It also includes some special item options like definining custom rotation values - rotation-west, rotation-up, etc. Also the buy/sell amounts can also be customized: buy-1, buy-4, buy-16, buy-64, buy-all!
+The config editor is harder to read and may in some cases take longer (or sometimes shorter) to edit. It also includes some special item options. 
+* Custom rotation values: `hologram-rotation-up/north/east/south/west/down` `hologram-rotation-all` is the default item, which covers all use cases. Either use `all` or *all* of the individual values. 
+* Custom buy/sell amounts! You can define how many items are sold/bought with the individual buttons: `(sell/buy)-1/2/3/4/.../1728/all`, where `all` will calculate the maximum amount a player can buy/sell at the moment, calculated via the available shop/player storage and available shopowner/player balance.
 
-A more elaborate description of this way to edit is still WIP.
+There are some other special cases, like the `hologram-message-item` or `transaction-logs` item, which are replicated over many slots in the GUI and therefore do not have a slot allocated in the GUI. Or the shop item, which does not have a material, since it will be applied per shop. Check here for the [current config](https://github.com/ItzAmirreza/EzChestShop/blob/main/core/src/main/resources/guis.yml) which includes comments that show all special options.
