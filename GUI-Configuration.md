@@ -1,0 +1,47 @@
+# GUI Configuration
+ECS has a very customizable GUIs. However this power comes with a certain "responsibility". Moving items around may cause problems with future updates. When we add new items, increase the size of the GUI or similar, we might mess with your custom layout. For that reason we implemented a system to warn you if Items are overlapping or are outside of the GUI bounds. Simply changing the type of a item will however cause no problems. Only moving items or changing the GUI size can cause extra work for you in the future.
+
+## Ingame Editor
+### GUI Editor Main Menu
+To access the ingame GUI editor, you can use the command `/ecsadmin configure-guis`. This will open a GUI that allows you to select which GUI you want to edit.
+<img width="257" alt="Screenshot_23" src="https://user-images.githubusercontent.com/43675593/232004036-265f8e00-6ccc-4dc5-b4dc-8c66e72a5268.png">
+
+
+### GUI Options
+When selecting a GUI to edit, you'll get to a overall GUI option screen:
+
+<img width="259" alt="Screenshot_24" src="https://user-images.githubusercontent.com/43675593/232004400-a95ec0d5-49db-47a4-bbf2-8a0ea83fb067.png">
+
+* Chest - allows you to edit the GUI.
+* Black Stained glass (center of the gui, below the middle paper) - clicking this button will open the Background selector.
+* Rail - left clicking decreases the amount of rows in the gui, while right clicking increases the row count.
+* Arrow - return to main menu
+
+### GUI Editor
+<img width="491" alt="Screenshot_25" src="https://user-images.githubusercontent.com/43675593/232006403-11262b2f-3d9e-4e19-85fe-1d3c32cd553c.png">
+
+In this view you can add/remove/modify/move around all GUI items. The controls for each field are displayed when you hover over the individual items. Some items may overlap, like the toggle buttons or the different storage display buttons. These won't throw any warnings and you can cycle through them via Right clicking.
+
+<img width="266" alt="Screenshot_26" src="https://user-images.githubusercontent.com/43675593/232008665-a4ab47b9-0094-4bf6-9f4e-ee56e616ff74.png">
+
+### Item Editor
+Via left clicking you can edit the currently hovered item. This will allow you to change the item type & amount and if the item has a enchanted glow effect. To change the item, simply select a item from your inventory and it's type & amount will be automatically detected. Please keep in mind that this editor is rather simplistic at the moment, so items with custom data like player heads or potions with specific colours will only render in their default state. If you want to improve our editor, feel free to submit a Pull Request to implement the feature you'd like to use.
+
+<img width="260" alt="Screenshot_27" src="https://user-images.githubusercontent.com/43675593/232009558-8bc22eb4-0fb1-45ca-8bd6-f75f456eddaf.png">
+
+### Item Adder
+In the GUI Editor, wherever you press `F`, you can add a item. You will always be able to add decorative items. These items have no button like interactions and simply allow you to decorate your GUIs. Additionally the GUI will include items that are currently not part of the GUI. This will most likely be because the item has been deleted at some point.
+
+<img width="262" alt="Screenshot_28" src="https://user-images.githubusercontent.com/43675593/232015055-76d7ea7e-ef82-412f-9b70-f61d91585c7c.png">
+
+Here is a example of custom Items being used to customize the shop GUI. The black stained glass is a placeholder for Air blocks, which can also be selected as the background. Keep in mind that this GUI has extra items, is missing the custom amount buy/sell item and has more slots, which may lead to extra work in the future, when we modify the GUI with new options.
+
+<img width="253" alt="Screenshot_29" src="https://user-images.githubusercontent.com/43675593/232016686-2917e38b-0dc9-479f-9409-c9aafee159c8.png">
+
+
+
+## Config file Editor
+
+The config editor is harder to read and may in some cases take longer (or sometimes shorter) to edit. It also includes some special item options like definining custom rotation values - rotation-west, rotation-up, etc. Also the buy/sell amounts can also be customized: buy-1, buy-4, buy-16, buy-64, buy-all!
+
+A more elaborate description of this way to edit is still WIP.
