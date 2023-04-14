@@ -48,3 +48,20 @@ The config editor is harder to read and may in some cases take longer (or someti
 * Custom buy/sell amounts! You can define how many items are sold/bought with the individual buttons: `(sell/buy)-1/2/3/4/.../1728/all`, where `all` will calculate the maximum amount a player can buy/sell at the moment, calculated via the available shop/player storage and available shopowner/player balance.
 
 There are some other special cases, like the `hologram-message-item` or `transaction-logs` item, which are replicated over many slots in the GUI and therefore do not have a slot allocated in the GUI. Or the shop item, which does not have a material, since it will be applied per shop. Check here for the [current config](https://github.com/ItzAmirreza/EzChestShop/blob/main/core/src/main/resources/guis.yml) which includes comments that show all special options.
+
+## Future proofing your GUIs
+
+As mentioned before, GUIs are easy to break and hard for us to future proof while still giving you all the freedom. Whenever we 
+* change the arrangement of items
+* add new items
+* remove items
+* change the size of the GUI
+
+your customized GUIs are in danger of being distorted. Whenever we update our GUIs or config files, we attempt to make upgrading as smooth as possible, however we can only guarantee that for the default GUI. But don't fear to express your server in your shops! When we update the shops and something breaks, we are sending you a notification should a) a item be invisible because your GUI is too small or b) your items overlap each other, causing one of them never to appear.
+
+![image](https://user-images.githubusercontent.com/43675593/232139877-94555b1e-9f77-4f91-b945-41754a626958.png)
+
+Should this problem arise, the message above tells you where (Server Settings) and which items (hologram-rotation-all and shop-admins) are overlapping. You can fix this pretty easily via modifying the broken gui with `/ecsadmin configure-guis`. For a detailed guide, see the content above regarding the ingame editor!
+
+### How can I avoid changes in the future?
+If you never touch the GUI config, we can guarantee you won't ever have to worry about them! Also, changes to individual items like the material, or if it is glowing won't cause problems. Changing the layout or slots of a GUI is however a category that might lead to future work. So if you use a custom GUI, always check the GUIs when you update the plugin on your server to make sure everything is still alright!
