@@ -4,6 +4,7 @@ ECS has a very customizable GUIs. However this power comes with a certain "respo
 ## Ingame Editor
 ### GUI Editor Main Menu
 To access the ingame GUI editor, you can use the command `/ecsadmin configure-guis`. This will open a GUI that allows you to select which GUI you want to edit.
+
 <img width="257" alt="Screenshot_23" src="https://user-images.githubusercontent.com/43675593/232004036-265f8e00-6ccc-4dc5-b4dc-8c66e72a5268.png">
 
 
