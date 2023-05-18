@@ -56,7 +56,7 @@ All the infos about Build Tools and how to get them, can be found in the [Spigot
   - [1.16 R1](https://www.spigotmc.org/wiki/buildtools/#1-16-1) `java -jar BuildTools.jar --rev 1.16.1`
   - [1.16 R2](https://www.spigotmc.org/wiki/buildtools/#1-16-3) `java -jar BuildTools.jar --rev 1.16.3`
   - [1.16 R3](https://www.spigotmc.org/wiki/buildtools/#1-16-5) `java -jar BuildTools.jar --rev 1.16.5`
-  - [1.17 R1](https://www.spigotmc.org/wiki/buildtools/#1-17-1) `java -jar BuildTools.jar --rev 1.17.2`
+  - [1.17 R1](https://www.spigotmc.org/wiki/buildtools/#1-17-1) `java -jar BuildTools.jar --rev 1.17.1`
   - [1.18 R1](https://www.spigotmc.org/wiki/buildtools/#1-18-1) `java -jar BuildTools.jar --rev 1.18.1`
   - [1.18 R2](https://www.spigotmc.org/wiki/buildtools/#1-18-2) `java -jar BuildTools.jar --rev 1.18.2`
   - [1.19 R1](https://www.spigotmc.org/wiki/buildtools/#1-19-2) `java -jar BuildTools.jar --rev 1.19.2`
