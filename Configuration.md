@@ -84,8 +84,12 @@ If `shop.settings.custom-amount-transactions` is set to true (default), players 
 * `shop.settings.hologram-messages.line-count-default` sets the default amount of lines that can be used for Hologram messages. Default = 1 (1-4). This setting will be overridden if `permissions.hologram-message-line-count` is true.
 * `shop.settings.hologram-messages.show-empty-shop-always` toggles if <emptyShopInfo/> should show up regardless of `shops.hologram.distance.show-items-first.
 
+### Shop commands
+You can enable this feature if you want to execute commands on certain actions like buying or selling items. The commands defined here apply to all admin/player shops, however using the `shopCommands.yml` or the ingame editor available under `/ecsadmin shop-commands` (admin use only!), one can also add commands to individual shops. Since the length
+
 ## Economy
-Under `economy.server-currency`, you can define the currency that you are using for your server. Default = `$`
+* Under `economy.server-currency`, you can define the currency that you are using for your server. Default = `$`
+* If you wish to use XP points instead of a Vault based economy, either turn this option on or don't add Vault/an Economy plugin, as then this option will be toggled to true automatically.
 
 ## Commands
 If your server is not using the /shop or /adminshop command for anything else, you can enable aliases for the /ecs and /ecsadmin commands!
