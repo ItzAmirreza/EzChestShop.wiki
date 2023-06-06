@@ -4,11 +4,11 @@ also post pre-releases over on [Discord](https://discord.gg/rSfsqgCqBZ).
 
 1. Download the plugin
 2. Put the jar file in the plugins folder.
-3. Make sure you have all [Dependencies](https://github.com/ItzAmirreza/EzChestShop/wiki/Getting-Started#dependencies)
+3. Make sure you have all [Dependencies](https://github.com/ItzAmirreza/EzChestShop/wiki/Getting-Started#dependencies) if you wish to use a vault based economy.
 4. Start the server.
 
 ## Dependencies
-These files need to be placed inside your plugins folder for EzChestShop to work.
+These files need to be placed inside your plugins folder for EzChestShop to work. If these are not present, the plugin will switch to an XP based economy automatically in 1.5.7 or above.
 * [Vault](https://www.spigotmc.org/resources/vault.34315/)
 * An economy plugin that uses the Vault API like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) or [EconomyPlus](https://www.spigotmc.org/resources/economyplus.92975/)
 
