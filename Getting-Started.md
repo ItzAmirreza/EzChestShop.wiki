@@ -10,7 +10,7 @@ also post pre-releases over on [Discord](https://discord.gg/rSfsqgCqBZ).
 ## Dependencies
 These files need to be placed inside your plugins folder for EzChestShop to work. If these are not present, the plugin will switch to an XP based economy automatically in 1.5.7 or above.
 * [Vault](https://www.spigotmc.org/resources/vault.34315/)
-* An economy plugin that uses the Vault API like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) or [EconomyPlus](https://www.spigotmc.org/resources/economyplus.92975/)
+* An economy plugin that uses the Vault API like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) or [BetterEconomy](https://www.spigotmc.org/resources/bettereconomy.96690/) (You can find infos on how to use BetterEconomy on their [GitHub Page](https://github.com/HSGamer/BetterEconomy/))
 
 # Try out EzChestShop
 The Servers below are using EzChestShop. If you just want to test out the plugin, hop on any of these servers and try out the Shop Systems!
