@@ -62,6 +62,8 @@ All the infos about Build Tools and how to get them, can be found in the [Spigot
   - [1.19 R1](https://www.spigotmc.org/wiki/buildtools/#1-19-2) `java -jar BuildTools.jar --rev 1.19.2`
   - [1.19 R2](https://www.spigotmc.org/wiki/buildtools/#1-19-3) `java -jar BuildTools.jar --rev 1.19.3`
   - [1.19 R3](https://www.spigotmc.org/wiki/buildtools/#1-19-4) `java -jar BuildTools.jar --rev 1.19.4`
+  - [1.20 R1](https://www.spigotmc.org/wiki/buildtools/#1-20-1) `java -jar BuildTools.jar --rev 1.20.1`
+  - [1.20 R2](https://www.spigotmc.org/wiki/buildtools/#1-20-2) `java -jar BuildTools.jar --rev 1.20.2 --remapped`
 
 You will need different Java version for the installs, so replace the `java` part of the account with the respective jdk java.exe file.
   - 1.14-1.16 -> Java 8-13
