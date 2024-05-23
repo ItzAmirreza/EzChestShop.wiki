@@ -104,6 +104,7 @@ For that, we will be using Maven, a system that helps us manage libraries and ex
 In the top Right Corner of the Screen, you will find a Tab on the right bar called `Maven`. Expand the Tab and you will see `EzChestShop` and below `Lifecycle`. Expand the `Lifecycle` and click on `package`. If everything went right, the plugin should now be compiling in the `Run` Console down below! It should stop with the Message *Process finished with exit code 0*
 
 If this does not work for you, you might be using an unsupported version of Maven, as there are issues with a dependency we use. To fix them, ensure you are using a version below 3.9. You can check via running `mvn --version` in the maven command panel in Intellij - see the following screenshot.
+
 ![image](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/40690678-5a1a-4203-bda0-158089887031)
 
 If you are using an unsupported version, type in the following command `mvn wrapper:wrapper -Dmaven=3.8.8` - which downloads and creates a wrapper for you to build the project in an older version of maven. Grab a terminal e.g. powershell and run `./mvnw package` in the root of the ECS project. This will be the pipeline you can use to build the project.
