@@ -25,13 +25,15 @@ Later on we will also need to install the Spigot BuildTools and potentially Git,
 # 2. Creating your own Version of EzChestShop
 In order to fork a project, you need to click on the `Fork` button, in the top right corner. If you press it, it will probably ask you for what purpose you want to create this fork. Choose for contributing to this project if you want to help developing EzChestShop!
 
-![Forking EzChestShop](https://media.discordapp.net/attachments/913885553206911048/913885656088997898/Screenshot_592.png)
+![image](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/6e7ea976-068b-41c4-91ee-0af01574b370)
 
 Next up, you will want to clone EzChestShop to your local machine. Using GitHub Desktop, you will need to navigate to the `Add` button, located in the upper right area. It might be hidden by the right-most dropdown button. Next, choose `Clone Repository`.
-![GitHub Desktop add Repository](https://media.discordapp.net/attachments/913885553206911048/913885657007529984/Screenshot_590.png)
+
+![GitHub Desktop add Repository](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/895c35ca-b378-4eec-a860-ace63c1c848d)
 
 In the opened Menu, 1. choose the *GitHub.com* TAB. Next, (2.) select the repository you just forked e.g. `YOURNAME/EzChestShop`. If it is not showing up, try pressing the Refresh 🔄 Button. Then (3.) choose the Destination you want to clone this file to. Finally (4.) press `Clone`!
-![GitHub Desktop choose Cloning](https://media.discordapp.net/attachments/913885553206911048/913885655896047616/Screenshot_591.png)
+
+![GitHub Desktop choose Cloning](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/9fbf74eb-def7-4182-8d30-dd2a09f7b005)
 
 Congratulations! You've just forked and downloaded a Project to your Computer!
 
@@ -39,11 +41,12 @@ Congratulations! You've just forked and downloaded a Project to your Computer!
 
 ## Opening your Fork of EzChestShop
 When you first open Intellij, you will be presented with the Homescreen. In there, choose `Open` and navigate to the Folder where you cloned EzChestShop to. Select the Project Folder and hit `OK`.
-![Open a Project in Intellij](https://media.discordapp.net/attachments/913885553206911048/913885656281915422/Screenshot_593.png)
+
+![Open a Project in Intellij](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/6efb4246-2bc4-4d65-aaa6-a14191a30363)
 
 Alternatively, if you are already in the Developing area, you can access the Open menu using `File -> Open`
 
-![File -> Open in Intellij](https://media.discordapp.net/attachments/913885553206911048/913885656458088458/Screenshot_598.png)
+![File -> Open in Intellij](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/7b62454a-a691-42b2-81b1-f485a8999a88)
 
 When first opening a new Project in Intellij, you might have to wait a few minutes, because the Software is indexing the project. You can see the progress bar in the bottom right. Meanwhile, look into downloading the Build tools or setting up your local Server.
 
@@ -51,19 +54,10 @@ When first opening a new Project in Intellij, you might have to wait a few minut
 In order to access all the Libararies used by plugins like EzChestShop it is Required to Download Build Tools. Additionally Build Tools are a nice way of looking up which Events and other classes exist in Spigot.
 
 All the infos about Build Tools and how to get them, can be found in the [Spigot Wiki](https://www.spigotmc.org/wiki/buildtools/)! For EzChestShop you will need these versions:
-  - [1.14 R1](https://www.spigotmc.org/wiki/buildtools/#1-14-4) `java -jar BuildTools.jar --rev 1.14.4`
-  - [1.15 R1](https://www.spigotmc.org/wiki/buildtools/#1-15-2) `java -jar BuildTools.jar --rev 1.15.2`
-  - [1.16 R1](https://www.spigotmc.org/wiki/buildtools/#1-16-1) `java -jar BuildTools.jar --rev 1.16.1`
-  - [1.16 R2](https://www.spigotmc.org/wiki/buildtools/#1-16-3) `java -jar BuildTools.jar --rev 1.16.3`
   - [1.16 R3](https://www.spigotmc.org/wiki/buildtools/#1-16-5) `java -jar BuildTools.jar --rev 1.16.5`
   - [1.17 R1](https://www.spigotmc.org/wiki/buildtools/#1-17-1) `java -jar BuildTools.jar --rev 1.17.1`
-  - [1.18 R1](https://www.spigotmc.org/wiki/buildtools/#1-18-1) `java -jar BuildTools.jar --rev 1.18.1`
   - [1.18 R2](https://www.spigotmc.org/wiki/buildtools/#1-18-2) `java -jar BuildTools.jar --rev 1.18.2`
-  - [1.19 R1](https://www.spigotmc.org/wiki/buildtools/#1-19-2) `java -jar BuildTools.jar --rev 1.19.2`
-  - [1.19 R2](https://www.spigotmc.org/wiki/buildtools/#1-19-3) `java -jar BuildTools.jar --rev 1.19.3`
   - [1.19 R3](https://www.spigotmc.org/wiki/buildtools/#1-19-4) `java -jar BuildTools.jar --rev 1.19.4`
-  - [1.20 R1](https://www.spigotmc.org/wiki/buildtools/#1-20-1) `java -jar BuildTools.jar --rev 1.20.1`
-  - [1.20 R2](https://www.spigotmc.org/wiki/buildtools/#1-20-2) `java -jar BuildTools.jar --rev 1.20.2 --remapped`
   - [1.20 R3](https://www.spigotmc.org/wiki/buildtools/#1-20-4) `java -jar BuildTools.jar --rev 1.20.4 --remapped`
 
 You will need different Java version for the installs, so replace the `java` part of the account with the respective jdk java.exe file.
@@ -105,9 +99,14 @@ You've just made a "super cool, awesome, amazing" change to the plugin! XD Now i
 
 For that, we will be using Maven, a system that helps us manage libraries and exporting of the plugin.
 
-![Maven Exporting](https://media.discordapp.net/attachments/913885553206911048/913916291226697768/Screenshot_606.png) 
+![Maven Exporting](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/c820e3bb-1d4c-46e5-bcdb-f1cfc25bc8c3)
 
 In the top Right Corner of the Screen, you will find a Tab on the right bar called `Maven`. Expand the Tab and you will see `EzChestShop` and below `Lifecycle`. Expand the `Lifecycle` and click on `package`. If everything went right, the plugin should now be compiling in the `Run` Console down below! It should stop with the Message *Process finished with exit code 0*
+
+If this does not work for you, you might be using an unsupported version of Maven, as there are issues with a dependency we use. To fix them, ensure you are using a version below 3.9. You can check via running `mvn --version` in the maven command panel in Intellij - see the following screenshot.
+![image](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/40690678-5a1a-4203-bda0-158089887031)
+
+If you are using an unsupported version, type in the following command `mvn wrapper:wrapper -Dmaven=3.8.8` - which downloads and creates a wrapper for you to build the project in an older version of maven. Grab a terminal e.g. powershell and run `./mvnw package` in the root of the ECS project. This will be the pipeline you can use to build the project.
 
 You can find the compiled version in the `target` folder, which should be located at the same level as your `src` folder, directly below it. Inside the `target` folder, you will find 3 versions: *EzChestShop-1.x.x-shaded.jar*, *EzChestShop-1.x.x-original.jar* and *EzChestShop-1.x.x.jar*. We are interested in the last of them, the others are simply created in the process of packaging.
 
@@ -148,7 +147,7 @@ Restart the server and you should be all set!
 
 Whenever you start the Server, the console will print a bunch of outputs that inform you of what's going on on the server. The plugins are enabled pretty late in this process, so you should see your modified line quite at the end.
 
-![Console modified plugin enable message](https://media.discordapp.net/attachments/913885553206911048/913932539645788221/Screenshot_608.png)
+![Console modified plugin enable message](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/472bac19-dc1d-4c29-ba8c-34cf96554fb0)
 
 # Further Reading
 
