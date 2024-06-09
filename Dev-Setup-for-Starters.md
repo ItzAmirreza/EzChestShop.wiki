@@ -66,6 +66,7 @@ You will need different Java version for the installs, so replace the `java` par
   - 1.18-1.19-> Java 17
 
 Since January 2024, Build Tools also provides a GUI, so feel free to use their executable to install the versions mentioned above. You will still need to have the Java versions mentioned above installed and make sure to check the `Remap` option when installing!
+
 ![Screenshot 2024-06-09 130629](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/6170c329-4cdc-46a2-a2e7-a6a3a41096ff)
 
 ## Making your first changes
