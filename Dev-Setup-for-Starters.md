@@ -53,7 +53,7 @@ When first opening a new Project in Intellij, you might have to wait a few minut
 ## Downloading Spigot Build Tools
 In order to access all the Libararies used by plugins like EzChestShop it is Required to Download Build Tools. Additionally Build Tools are a nice way of looking up which Events and other classes exist in Spigot.
 
-All the infos about Build Tools and how to get them, can be found in the [Spigot Wiki](https://www.spigotmc.org/wiki/buildtools/)! For EzChestShop you will need these versions:
+All the infos about Build Tools and how to get them, can be found in the [Spigot Wiki](https://www.spigotmc.org/wiki/buildtools/)! You can install Build Tools to any folder, all the important assets are going to be relocated to the `~/.m2` folder, but feel free to stay organized ;). For EzChestShop you will need these versions:
   - [1.16 R3](https://www.spigotmc.org/wiki/buildtools/#1-16-5) `java -jar BuildTools.jar --rev 1.16.5`
   - [1.17 R1](https://www.spigotmc.org/wiki/buildtools/#1-17-1) `java -jar BuildTools.jar --rev 1.17.1`
   - [1.18 R2](https://www.spigotmc.org/wiki/buildtools/#1-18-2) `java -jar BuildTools.jar --rev 1.18.2`
@@ -64,6 +64,9 @@ You will need different Java version for the installs, so replace the `java` par
   - 1.14-1.16 -> Java 8-13
   - 1.17 -> Java 16
   - 1.18-1.19-> Java 17
+
+Since January 2024, Build Tools also provides a GUI, so feel free to use their executable to install the versions mentioned above. You will still need to have the Java versions mentioned above installed and make sure to check the `Remap` option when installing!
+![Screenshot 2024-06-09 130629](https://github.com/ItzAmirreza/EzChestShop/assets/43675593/6170c329-4cdc-46a2-a2e7-a6a3a41096ff)
 
 ## Making your first changes
 Let's start simple, by changing the Enable Message of the Plugin!
